@@ -1,0 +1,27 @@
+{
+  "saved_at": "20260317_133544",
+  "batch_id": "20260317_133419",
+  "doctor_name": "韩锦",
+  "records": [
+    {
+      "patient_name": "李兵雄",
+      "doctor_name": "韩锦",
+      "visit_type": "V0",
+      "visit_date": "2026-03-06",
+      "doctor_fee": 500,
+      "patient_fee": 70,
+      "interval_ok": true,
+      "interval_months": null,
+      "warning": ""
+    }
+  ],
+  "file_hashes": {
+    "韩锦-李兵雄-v0.pdf": "417eccdf7a7aadec536ef362e1e81cbe",
+    "韩锦-执业证-1.jpg": "eb90470c743b0f30d61fff68d592e36b",
+    "韩锦-执业证-2.jpg": "563923c9eeddf2f5009308be83a33a8b",
+    "韩锦-胸牌.jpg": "ecbd190966608acb2ee95baa6dabb682",
+    "韩锦-协作协议.pdf": "06c562ce8d29ba1c39113628c68bbdbd",
+    "韩锦-操作手册.pdf": "d0024b5c33a73ad68171208f56e951c3",
+    "李兵雄-知情同意书.pdf": "90b77d0ee2aa4bcf0e2a7d146fcd1244"
+  }
+}

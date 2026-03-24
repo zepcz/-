@@ -1,0 +1,27 @@
+# 打包输出（大文件，由 GitHub Actions 自动生成）
+payment_checker/dist/
+payment_checker/build/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 测试临时文件
+test_temp/
+debug_out.txt
+
+# 输出目录（含患者信息，不推送）
+2026*/
+档案/
+
+# 原始材料压缩包
+*.zip
+3月支付材料/

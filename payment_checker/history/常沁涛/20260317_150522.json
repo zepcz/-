@@ -1,0 +1,39 @@
+{
+  "saved_at": "20260317_150522",
+  "batch_id": "20260317_150453",
+  "doctor_name": "常沁涛",
+  "records": [
+    {
+      "patient_name": "杨春玲",
+      "doctor_name": "常沁涛",
+      "visit_type": "V0",
+      "visit_date": "2026-03-04",
+      "doctor_fee": 500,
+      "patient_fee": 70,
+      "interval_ok": true,
+      "interval_months": null,
+      "warning": ""
+    },
+    {
+      "patient_name": "高刚",
+      "doctor_name": "常沁涛",
+      "visit_type": "V0",
+      "visit_date": "2026-03-03",
+      "doctor_fee": 500,
+      "patient_fee": 70,
+      "interval_ok": true,
+      "interval_months": null,
+      "warning": ""
+    }
+  ],
+  "file_hashes": {
+    "常沁涛-杨春玲-v0.pdf": "2ca26692275ced77a1cc8051b04b1392",
+    "常沁涛-高刚-v0.pdf": "6aa769e9916faa7d28fcdae902c16690",
+    "常沁涛-执业证.jpg": "2c58433c2a1fdca4dad82f69b3c5bff3",
+    "常沁涛-胸牌.jpg": "7023ab1080d85c13fb24c0ad2fff3e54",
+    "常沁涛-协作协议.pdf": "2093e27408e10ea4b1164c2ba35499dc",
+    "常沁涛-操作手册.pdf": "8754b81bb010f0884c1433d30d3d0140",
+    "杨春玲-知情同意书.pdf": "c71b53654d7279725d45eba8a7fd9b89",
+    "高刚-知情同意书.pdf": "ccdc0e9c52b98fadc018c6630c1002ff"
+  }
+}

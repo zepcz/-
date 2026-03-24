@@ -1,0 +1,7 @@
+pymupdf
+openpyxl
+python-dateutil
+Pillow
+rarfile
+python-docx
+requests

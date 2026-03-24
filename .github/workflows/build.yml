@@ -1,0 +1,105 @@
+name: 打包可执行文件
+
+on:
+  push:
+    branches: [ main, master ]
+    tags:
+      - 'v*'
+  workflow_dispatch:   # 允许手动触发
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安装依赖
+        run: |
+          pip install pyinstaller
+          pip install pymupdf openpyxl python-dateutil Pillow rarfile python-docx requests
+
+      - name: 打包 Windows exe
+        working-directory: payment_checker
+        run: pyinstaller 打包配置.spec --clean
+
+      - name: 上传 Windows 构建产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: 支付材料审核系统-Windows
+          path: payment_checker/dist/支付材料审核系统.exe
+          retention-days: 30
+
+  build-macos:
+    runs-on: macos-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安装依赖
+        run: |
+          pip install pyinstaller
+          pip install pymupdf openpyxl python-dateutil Pillow rarfile python-docx requests
+
+      - name: 打包 macOS app
+        working-directory: payment_checker
+        run: pyinstaller 打包配置.spec --clean
+
+      - name: 压缩 macOS app
+        run: |
+          cd payment_checker/dist
+          zip -r 支付材料审核系统-Mac.zip 支付材料审核系统
+
+      - name: 上传 macOS 构建产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: 支付材料审核系统-macOS
+          path: payment_checker/dist/支付材料审核系统-Mac.zip
+          retention-days: 30
+
+  # 如果是 tag 推送（如 v1.0），自动创建 Release 并附上下载链接
+  release:
+    needs: [build-windows, build-macos]
+    runs-on: ubuntu-latest
+    if: startsWith(github.ref, 'refs/tags/')
+    permissions:
+      contents: write
+    steps:
+      - name: 下载 Windows 产物
+        uses: actions/download-artifact@v4
+        with:
+          name: 支付材料审核系统-Windows
+          path: ./artifacts/windows
+
+      - name: 下载 macOS 产物
+        uses: actions/download-artifact@v4
+        with:
+          name: 支付材料审核系统-macOS
+          path: ./artifacts/macos
+
+      - name: 创建 GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: ${{ github.ref_name }} 支付材料审核系统
+          body: |
+            ## 下载说明
+
+            | 系统 | 文件 | 说明 |
+            |------|------|------|
+            | Windows | `支付材料审核系统.exe` | 双击直接运行 |
+            | macOS | `支付材料审核系统-Mac.zip` | 解压后双击运行 |
+
+            无需安装 Python，双击即用。
+          files: |
+            artifacts/windows/支付材料审核系统.exe
+            artifacts/macos/支付材料审核系统-Mac.zip

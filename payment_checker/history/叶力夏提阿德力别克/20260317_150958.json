@@ -1,0 +1,26 @@
+{
+  "saved_at": "20260317_150958",
+  "batch_id": "20260317_150942",
+  "doctor_name": "叶力夏提阿德力别克",
+  "records": [
+    {
+      "patient_name": "张丽泰",
+      "doctor_name": "叶力夏提阿德力别克",
+      "visit_type": "V0",
+      "visit_date": "2026-03-05",
+      "doctor_fee": 500,
+      "patient_fee": 70,
+      "interval_ok": true,
+      "interval_months": null,
+      "warning": ""
+    }
+  ],
+  "file_hashes": {
+    "叶力夏提·阿德力别克-张丽泰-v0.pdf": "5b97d80016b24ab820dc0e5d8bfa3630",
+    "叶力夏提·阿德力别克-执业证.jpg": "f9cdfe7f705ac86997be117016c9e7a2",
+    "叶力夏提·阿德力别克-胸牌.jpg": "85f40200f9005efcb7bf939e04daaaec",
+    "叶力夏提·阿德力别克-协作协议.pdf": "6963965c7631c2e178bafaa5650c1a7e",
+    "叶力夏提·阿德力别克-操作手册.pdf": "91ead0ea64478d144e3003d0612ad29a",
+    "张丽泰-知情同意书.pdf": "58a97373715807dda0551106c9445a02"
+  }
+}

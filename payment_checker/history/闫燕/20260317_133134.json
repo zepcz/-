@@ -1,0 +1,27 @@
+{
+  "saved_at": "20260317_133134",
+  "batch_id": "20260317_133028",
+  "doctor_name": "闫燕",
+  "records": [
+    {
+      "patient_name": "付俊",
+      "doctor_name": "闫燕",
+      "visit_type": "V0",
+      "visit_date": "2026-03-04",
+      "doctor_fee": 500,
+      "patient_fee": 70,
+      "interval_ok": true,
+      "interval_months": null,
+      "warning": ""
+    }
+  ],
+  "file_hashes": {
+    "闫燕-付俊-v0.pdf": "7d34a0215397f5bae8e70abcbb0c465e",
+    "闫燕-执业证-1.jpg": "408ea7cbc5cef045ef5307b0b3c73ba3",
+    "闫燕-执业证-2.jpg": "f7cad48432a35e1a24d9fab4f9e2828c",
+    "闫燕-胸牌.jpg": "e2034afec2ecaef3cfca718b6e7ee8e3",
+    "闫燕-协作协议.pdf": "2ec85c3cb0aec1d08ba9016d6d1c4f8d",
+    "闫燕-操作手册.pdf": "513344b9276b492cf1e3d675b46bb7b7",
+    "付俊-知情同意书.pdf": "6ed5cf3c077feeb1616d04680aa17e2c"
+  }
+}
